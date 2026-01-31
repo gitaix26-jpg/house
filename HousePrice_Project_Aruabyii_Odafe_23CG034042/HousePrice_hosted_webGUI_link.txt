@@ -1,0 +1,11 @@
+Name="Okwuokenye Olise Gerald"
+
+Matric Number="23CG034120"
+
+Machine Learning Algorithm Used="Random Forest Regressor"
+
+Model persistence="Joblib"
+
+Live URL of the hosted application="https://house-prices-gerald.streamlit.app"
+
+GitHub repository link="https://github.com/olliegerald/HousePrice_Project_Okwuokenye_Olise_Gerald_23CG034120"
